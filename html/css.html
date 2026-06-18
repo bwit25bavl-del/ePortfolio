@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explains CSS with selectors, layout, responsive design and animations.">
+  <title>CSS | CET188 Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="css">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">CET188 Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portfolioNav">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-shell-tight">
+      <div class="container">
+        <div class="hero-panel fade-in-up">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="hero-copy h-100 d-flex flex-column justify-content-center">
+                <span class="hero-kicker mb-3">CSS3 Styling</span>
+                <h1 class="display-4 text-white mb-3">CSS transforms plain HTML into a polished, responsive experience.</h1>
+                <p class="lead section-intro mb-4">CSS controls colour, typography, spacing, layout and animation. In a professional portfolio, it is responsible for the visual identity and for making the site feel deliberate rather than generic.</p>
+                <div class="hero-actions">
+                  <a class="btn btn-brand" href="#demo">Open the CSS demo</a>
+                  <a class="btn btn-brand-outline" href="#responsive">View responsive layout examples</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="hero-visual d-flex align-items-center justify-content-center">
+                <img src="../images/portfolio-hero.svg" alt="Placeholder illustration showing a modern developer dashboard">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface accent mb-3">Selectors</div>
+              <h3 class="h4 text-white">Target specific elements</h3>
+              <p>Selectors let you choose the element, class or ID you want to style. They are the foundation of reusable design.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface mb-3">Typography</div>
+              <h3 class="h4 text-white">Create hierarchy</h3>
+              <p>Font size, line height and weight guide the reader through the content and make the page easier to scan.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface warm mb-3">Spacing</div>
+              <h3 class="h4 text-white">Use margins and padding</h3>
+              <p>Spacing is what makes a layout breathe. It separates content blocks and improves readability on smaller screens.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface accent mb-3">Animations</div>
+              <h3 class="h4 text-white">Add subtle motion</h3>
+              <p>Small transitions and hover effects make the interface feel responsive without becoming distracting.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section-shell pt-0">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">Live CSS demo</span>
+              <h2 class="section-title h3">Change the style of the preview box.</h2>
+              <p id="css-preview-status" class="mb-3">Current preview style: base styling.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <button type="button" class="btn btn-sm btn-brand-outline active" data-style-option="">Base</button>
+                <button type="button" class="btn btn-sm btn-brand-outline" data-style-option="rounded">Rounded</button>
+                <button type="button" class="btn btn-sm btn-brand-outline" data-style-option="spacious">Spacious</button>
+                <button type="button" class="btn btn-sm btn-brand-outline" data-style-option="shadowed">Shadowed</button>
+              </div>
+              <label for="css-spacing-slider" class="form-label text-white">Padding control</label>
+              <input id="css-spacing-slider" type="range" class="form-range" min="16" max="48" value="28">
+              <p class="mb-0">Spacing value: <strong id="css-spacing-value" class="text-white">28px</strong></p>
+              <div class="code-block mt-3 mb-0">
+                <pre><code>.card {
+  margin: 1rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  transition: transform 0.3s ease;
+}</code></pre>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="css-preview h-100" data-css-preview>
+              <div class="preview-chip">Responsive UI preview</div>
+              <div class="preview-box">
+                <h3 class="h4 text-white">UI card example</h3>
+                <p class="mb-3">This box changes style through CSS classes and a small amount of JavaScript. That shows how layout, spacing and motion can be tuned without rewriting the whole page.</p>
+                <div class="row g-3">
+                  <div class="col-6">
+                    <div class="demo-item">Selector</div>
+                  </div>
+                  <div class="col-6">
+                    <div class="demo-item">Spacing</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="responsive" class="section-shell pt-0">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">Flexbox</span>
+              <h2 class="section-title h3">Aligning items in one direction.</h2>
+              <p>Flexbox is ideal for toolbars, card rows and buttons because it handles alignment and spacing in a single axis.</p>
+              <div class="flex-demo">
+                <div class="demo-item">Item A</div>
+                <div class="demo-item">Item B</div>
+                <div class="demo-item">Item C</div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">CSS Grid</span>
+              <h2 class="section-title h3">Structuring two-dimensional layouts.</h2>
+              <p>Grid is perfect for dashboard-style layouts because it controls rows and columns together.</p>
+              <div class="grid-demo">
+                <div class="demo-item">Grid 1</div>
+                <div class="demo-item">Grid 2</div>
+                <div class="demo-item">Grid 3</div>
+                <div class="demo-item">Grid 4</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell pt-0">
+      <div class="container">
+        <article class="surface-card">
+          <span class="section-label">Code sample</span>
+          <h2 class="section-title h3">A simple responsive rule with a hover transition.</h2>
+          <div class="code-block mb-0">
+            <pre><code>.portfolio-card:hover {
+  transform: translateY(-6px);
+}
+
+@media (max-width: 576px) {
+  .hero-copy {
+    padding: 1.25rem;
+  }
+}</code></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer site-footer mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <p class="mb-0">&copy; <span data-year></span> CET188 Professional Portfolio</p>
+      <p class="mb-0">CSS page with selectors, layout, responsive rules and animation examples.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

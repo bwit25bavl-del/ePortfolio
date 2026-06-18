@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explains Bootstrap 5 with practical live component examples.">
+  <title>Bootstrap | CET188 Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="bootstrap">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">CET188 Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portfolioNav">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-shell-tight">
+      <div class="container">
+        <div class="hero-panel fade-in-up">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="hero-copy h-100 d-flex flex-column justify-content-center">
+                <span class="hero-kicker mb-3">Bootstrap 5 Framework</span>
+                <h1 class="display-4 text-white mb-3">Bootstrap accelerates responsive design with a polished component system.</h1>
+                <p class="lead section-intro mb-4">Bootstrap helps developers build consistent interfaces quickly using containers, the grid system, navigation bars, cards, buttons, forms and utilities. It is especially useful when a project needs a professional result within a limited time.</p>
+                <div class="hero-actions">
+                  <a class="btn btn-brand" href="#components">See component examples</a>
+                  <a class="btn btn-brand-outline" href="#modal-demo">Open the modal demo</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="hero-visual d-flex align-items-center justify-content-center">
+                <img src="../images/portfolio-hero.svg" alt="Placeholder illustration for the Bootstrap section">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface accent mb-3">Containers</div>
+              <h3 class="h4 text-white">Control page width</h3>
+              <p>Containers keep content aligned and make it easier to manage spacing across different screen sizes.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface mb-3">Grid system</div>
+              <h3 class="h4 text-white">Build responsive columns</h3>
+              <p>Bootstrap grid classes create layouts that adapt from mobile to desktop without manual breakpoint calculations.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface warm mb-3">Utilities</div>
+              <h3 class="h4 text-white">Speed up styling</h3>
+              <p>Utility classes provide quick control over spacing, colour, alignment and display properties.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface accent mb-3">Components</div>
+              <h3 class="h4 text-white">Use ready-made UI patterns</h3>
+              <p>Cards, modals, alerts, forms and buttons help create a polished interface with less custom code.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="components" class="section-shell pt-0">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7">
+            <article class="bootstrap-preview h-100">
+              <span class="section-label">Live Bootstrap layout</span>
+              <h2 class="section-title h3">Container, grid and card examples inside one dashboard.</h2>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <div class="surface-card h-100">
+                    <h3 class="h5 text-white">Grid column</h3>
+                    <p class="mb-0">This card sits inside a responsive column.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="surface-card h-100">
+                    <h3 class="h5 text-white">Another column</h3>
+                    <p class="mb-0">The layout stacks naturally on smaller screens.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="demo-surface p-4">
+                <h3 class="h5 text-white">Responsive utilities</h3>
+                <p class="mb-0">Classes such as <strong>text-center</strong>, <strong>d-grid</strong>, <strong>gap-3</strong> and <strong>justify-content-between</strong> make layout adjustments fast and predictable.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-5">
+            <article class="bootstrap-preview h-100">
+              <span class="section-label">Controls</span>
+              <h2 class="section-title h3">Buttons, alerts and forms</h2>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <button type="button" class="btn btn-brand">Primary</button>
+                <button type="button" class="btn btn-outline-light rounded-pill">Outline</button>
+                <button type="button" class="btn btn-warning rounded-pill">Warning</button>
+              </div>
+              <div class="alert alert-info border-0" role="alert">
+                Bootstrap alerts can communicate status updates quickly and clearly.
+              </div>
+              <form class="row g-3">
+                <div class="col-12">
+                  <label class="form-label text-white" for="boot-name">Project name</label>
+                  <input id="boot-name" class="form-control" type="text" placeholder="Portfolio dashboard">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label text-white" for="boot-role">Role</label>
+                  <select id="boot-role" class="form-select">
+                    <option>Developer</option>
+                    <option>Designer</option>
+                    <option>Student</option>
+                  </select>
+                </div>
+                <div class="col-md-6 d-flex align-items-end">
+                  <button class="btn btn-brand w-100" type="button" data-bs-toggle="modal" data-bs-target="#bootstrapModal">Open modal</button>
+                </div>
+              </form>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modal-demo" class="section-shell pt-0">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">Why Bootstrap helps</span>
+              <h2 class="section-title h3">It keeps design consistent while saving time.</h2>
+              <ul class="list-check">
+                <li>The grid makes responsive layouts straightforward.</li>
+                <li>Components such as modals and alerts are ready to use.</li>
+                <li>Utility classes reduce the need for repetitive CSS.</li>
+                <li>The design stays visually coherent across pages.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">Code sample</span>
+              <h2 class="section-title h3">Bootstrap button and modal markup.</h2>
+              <div class="code-block mb-0">
+                <pre><code>&lt;button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#demoModal"&gt;
+  Open modal
+&lt;/button&gt;
+
+&lt;div class="modal fade" id="demoModal"&gt;...&lt;/div&gt;</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap modal uses the bundled Bootstrap JavaScript from the CDN. -->
+  <div class="modal fade" id="bootstrapModal" tabindex="-1" aria-labelledby="bootstrapModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light border border-secondary-subtle">
+        <div class="modal-header border-secondary-subtle">
+          <h2 class="modal-title fs-5" id="bootstrapModalLabel">Bootstrap component demonstration</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          This modal demonstrates a real Bootstrap component that works without custom JavaScript because the framework handles the interaction.
+        </div>
+        <div class="modal-footer border-secondary-subtle">
+          <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-brand" data-bs-dismiss="modal">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer site-footer mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <p class="mb-0">&copy; <span data-year></span> CET188 Professional Portfolio</p>
+      <p class="mb-0">Bootstrap page with containers, grid, cards, alerts, forms and modal examples.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

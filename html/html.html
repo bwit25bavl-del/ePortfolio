@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explains HTML, semantic structure and live HTML examples.">
+  <title>HTML | CET188 Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="html">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">CET188 Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portfolioNav">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-shell-tight">
+      <div class="container">
+        <div class="hero-panel fade-in-up">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="hero-copy h-100 d-flex flex-column justify-content-center">
+                <span class="hero-kicker mb-3">HTML5 Foundations</span>
+                <h1 class="display-4 text-white mb-3">HTML gives a webpage structure, meaning and accessibility.</h1>
+                <p class="lead section-intro mb-4">HTML is the skeleton of the web. It defines the content of a page and gives each part a semantic role so browsers, search engines and assistive technologies can understand it clearly.</p>
+                <div class="hero-actions">
+                  <a class="btn btn-brand" href="#examples">See live HTML examples</a>
+                  <a class="btn btn-brand-outline" href="#form-demo">Try the form demo</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="hero-visual d-flex align-items-center justify-content-center">
+                <img src="../images/portfolio-hero.svg" alt="A placeholder illustration of a polished developer workspace">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">Purpose of HTML</span>
+              <h2 class="section-title h3">HTML describes the content of a page.</h2>
+              <p>Without HTML, a browser would not know where the heading, paragraph, image, form or table starts and ends. HTML turns raw text into structured content that can be styled and scripted later.</p>
+              <ul class="list-check">
+                <li>Creates headings, paragraphs, lists and links.</li>
+                <li>Supports images, tables, forms and embedded media.</li>
+                <li>Works best when content is written semantically.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="surface-card h-100">
+              <span class="section-label">Semantic HTML</span>
+              <h2 class="section-title h3">Semantic tags improve meaning and accessibility.</h2>
+              <p>Semantic HTML uses tags that describe the role of the content, such as <strong>header</strong>, <strong>nav</strong>, <strong>main</strong>, <strong>article</strong> and <strong>footer</strong>. These tags help screen readers and search engines understand the page structure.</p>
+              <div class="code-block">
+                <pre><code>&lt;main&gt;
+  &lt;article&gt;
+    &lt;h2&gt;Project title&lt;/h2&gt;
+    &lt;p&gt;Meaningful content goes here.&lt;/p&gt;
+  &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="examples" class="section-shell pt-0">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-8">
+            <span class="section-label">Live examples</span>
+            <h2 class="section-title">HTML elements demonstrated inside a practical layout.</h2>
+            <p class="section-intro">The card below combines headings, text, lists, links, an image, a table and a form so the page reads like a mini reference page rather than a plain theory note.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <article class="html-example h-100">
+              <h3 class="h4 text-white">Example content structure</h3>
+              <h4 class="h5 text-white">Headings and paragraphs</h4>
+              <p>This page uses heading levels in a logical order. That helps the content feel organised and makes the document easier to scan.</p>
+              <h4 class="h5 text-white">Lists and links</h4>
+              <ul class="list-check mb-3">
+                <li>Semantic pages should use a clear hierarchy.</li>
+                <li>Links connect pages and guide the user through the site.</li>
+                <li>Lists are useful for grouping related ideas.</li>
+              </ul>
+              <p class="mb-3">Visit the <a href="../index.html">home page</a> or review the <a href="fullstack.html">full stack section</a> to see how the portfolio is organised.</p>
+              <h4 class="h5 text-white">Images and tables</h4>
+              <div class="row g-3 mb-3 align-items-center">
+                <div class="col-md-5">
+                  <img src="../images/portfolio-hero.svg" alt="Placeholder illustration of a responsive portfolio dashboard" class="img-fluid rounded-4 border border-secondary-subtle">
+                </div>
+                <div class="col-md-7">
+                  <table class="table table-sm table-borderless mb-0">
+                    <thead>
+                      <tr>
+                        <th>Element</th>
+                        <th>Purpose</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>&lt;img&gt;</td>
+                        <td>Displays an image with alt text.</td>
+                      </tr>
+                      <tr>
+                        <td>&lt;table&gt;</td>
+                        <td>Organises data into rows and columns.</td>
+                      </tr>
+                      <tr>
+                        <td>&lt;form&gt;</td>
+                        <td>Collects user input.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-5">
+            <article id="form-demo" class="html-example h-100">
+              <span class="section-label">Form example</span>
+              <h3 class="h4 text-white">Accessible HTML form with live feedback</h3>
+              <!-- The example form is validated by the shared JavaScript file. -->
+              <form id="html-demo-form" class="mt-3">
+                <div class="mb-3">
+                  <label for="html-name" class="form-label text-white">Full name</label>
+                  <input id="html-name" name="fullName" class="form-control" type="text" placeholder="Student name" required>
+                </div>
+                <div class="mb-3">
+                  <label for="html-email" class="form-label text-white">Email address</label>
+                  <input id="html-email" name="email" class="form-control" type="email" placeholder="name@example.com" required>
+                </div>
+                <div class="mb-3">
+                  <label for="html-topic" class="form-label text-white">Favourite topic</label>
+                  <input id="html-topic" name="topic" class="form-control" type="text" placeholder="Semantic HTML" required>
+                </div>
+                <div class="d-grid gap-2">
+                  <button class="btn btn-brand" type="submit">Submit example form</button>
+                </div>
+              </form>
+              <div id="html-form-feedback" class="alert alert-info mt-3 mb-0">Use the form above to see the live validation example.</div>
+              <div class="demo-surface p-3 mt-3">
+                <strong class="text-white d-block mb-2">Live summary</strong>
+                <p id="html-form-output" class="mb-0">The form is waiting for valid input.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell pt-0">
+      <div class="container">
+        <article class="surface-card">
+          <span class="section-label">Code sample</span>
+          <h2 class="section-title h3">Semantic layout example.</h2>
+          <div class="code-block mb-0">
+            <pre><code>&lt;header&gt;
+  &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;section&gt;...&lt;/section&gt;
+  &lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer site-footer mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <p class="mb-0">&copy; <span data-year></span> CET188 Professional Portfolio</p>
+      <p class="mb-0">HTML page with live examples of structure, semantics and forms.</p>
+    </div>
+  </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

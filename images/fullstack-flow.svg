@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Full stack flow diagram</title>
+  <desc id="desc">A placeholder diagram showing how front-end, API, back-end, and database layers interact.</desc>
+  <defs>
+    <linearGradient id="layer" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#10213f"/>
+      <stop offset="100%" stop-color="#1b355f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#7ff0bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="520" rx="36" fill="#07111f"/>
+  <rect x="60" y="70" width="980" height="380" rx="28" fill="#0b1629" stroke="#7dd3fc" stroke-opacity="0.22"/>
+  <text x="550" y="120" text-anchor="middle" fill="#ecf3ff" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Practical Full Stack Flow</text>
+
+  <rect x="110" y="190" width="190" height="150" rx="22" fill="url(#layer)" stroke="#7dd3fc" stroke-opacity="0.2"/>
+  <rect x="320" y="190" width="190" height="150" rx="22" fill="url(#layer)" stroke="#7dd3fc" stroke-opacity="0.2"/>
+  <rect x="530" y="190" width="190" height="150" rx="22" fill="url(#layer)" stroke="#7dd3fc" stroke-opacity="0.2"/>
+  <rect x="740" y="190" width="190" height="150" rx="22" fill="url(#layer)" stroke="#7dd3fc" stroke-opacity="0.2"/>
+
+  <text x="205" y="235" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700">Front End</text>
+  <text x="205" y="272" text-anchor="middle" fill="#9db0ca" font-family="Inter, Arial, sans-serif" font-size="17">HTML, CSS, UI events</text>
+
+  <text x="415" y="235" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700">API Layer</text>
+  <text x="415" y="272" text-anchor="middle" fill="#9db0ca" font-family="Inter, Arial, sans-serif" font-size="17">Routes and JSON responses</text>
+
+  <text x="625" y="235" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700">Back End</text>
+  <text x="625" y="272" text-anchor="middle" fill="#9db0ca" font-family="Inter, Arial, sans-serif" font-size="17">Logic, authentication, rules</text>
+
+  <text x="835" y="235" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700">Database</text>
+  <text x="835" y="272" text-anchor="middle" fill="#9db0ca" font-family="Inter, Arial, sans-serif" font-size="17">Tables and stored records</text>
+
+  <path d="M300 265h12" stroke="url(#accent)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M510 265h12" stroke="url(#accent)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 265h12" stroke="url(#accent)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M312 265l-16 -9v18z" fill="#7ff0bd"/>
+  <path d="M522 265l-16 -9v18z" fill="#7ff0bd"/>
+  <path d="M732 265l-16 -9v18z" fill="#7ff0bd"/>
+
+  <circle cx="205" cy="365" r="9" fill="#7dd3fc"/>
+  <circle cx="415" cy="365" r="9" fill="#7ff0bd"/>
+  <circle cx="625" cy="365" r="9" fill="#f9c97c"/>
+  <circle cx="835" cy="365" r="9" fill="#7dd3fc"/>
+  <text x="550" y="410" text-anchor="middle" fill="#d7e6ff" font-family="Inter, Arial, sans-serif" font-size="18">User action -> API request -> server logic -> database query -> response -> updated interface</text>
+</svg>

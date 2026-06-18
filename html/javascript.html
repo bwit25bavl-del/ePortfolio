@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explains JavaScript with live events, DOM updates and validation.">
+  <title>JavaScript | CET188 Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="javascript">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">CET188 Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portfolioNav">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-shell-tight">
+      <div class="container">
+        <div class="hero-panel fade-in-up">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="hero-copy h-100 d-flex flex-column justify-content-center">
+                <span class="hero-kicker mb-3">JavaScript Interactivity</span>
+                <h1 class="display-4 text-white mb-3">JavaScript adds behaviour, validation and dynamic updates to the page.</h1>
+                <p class="lead section-intro mb-4">JavaScript is the layer that makes the portfolio interactive. It responds to events, updates the DOM, validates form input and turns simple content into a responsive user experience.</p>
+                <div class="hero-actions">
+                  <a class="btn btn-brand" href="#interactive">Open the interactive examples</a>
+                  <a class="btn btn-brand-outline" href="#validation">Try validation and DOM updates</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="hero-visual d-flex align-items-center justify-content-center">
+                <img src="../images/portfolio-hero.svg" alt="Placeholder illustration for the JavaScript section">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface accent mb-3">Variables</div>
+              <h3 class="h4 text-white">Store information</h3>
+              <p>Variables keep values such as counters, names or selected options so the page can react intelligently.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface mb-3">Functions</div>
+              <h3 class="h4 text-white">Reuse logic</h3>
+              <p>Functions group tasks into reusable blocks, which keeps code easier to read and maintain.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface warm mb-3">Events</div>
+              <h3 class="h4 text-white">Respond to interaction</h3>
+              <p>Clicks, form submits and keystrokes are all events that can trigger JavaScript behavior.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="surface-card h-100">
+              <div class="badge-surface accent mb-3">DOM</div>
+              <h3 class="h4 text-white">Update content directly</h3>
+              <p>The DOM represents the page in memory so JavaScript can update text, classes and structure live.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="interactive" class="section-shell pt-0">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-4">
+            <article class="js-widget h-100">
+              <span class="section-label">Variables and functions</span>
+              <h2 class="section-title h3">Counter demo</h2>
+              <p>The buttons below change a variable value and update the screen immediately.</p>
+              <div class="display-4 text-white mb-3" id="counter-value">0</div>
+              <div class="d-flex flex-wrap gap-2">
+                <button class="btn btn-brand" type="button" data-counter-action="increase">Increase</button>
+                <button class="btn btn-brand-outline" type="button" data-counter-action="decrease">Decrease</button>
+                <button class="btn btn-outline-warning rounded-pill" type="button" data-counter-action="reset">Reset</button>
+              </div>
+              <div class="code-block mt-3 mb-0">
+                <pre><code>let counter = 0;
+function updateCounter() {
+  counter += 1;
+  display.textContent = counter;
+}</code></pre>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="js-widget h-100">
+              <span class="section-label">Events and DOM</span>
+              <h2 class="section-title h3">Dynamic quote generator</h2>
+              <p>Click the button to change the content without refreshing the page.</p>
+              <div class="demo-surface p-3 mb-3">
+                <p id="quote-output" class="mb-0 text-white">JavaScript keeps the interface lively and responsive.</p>
+              </div>
+              <button id="quote-button" class="btn btn-brand" type="button">Change quote</button>
+              <hr class="hr-soft my-4">
+              <button id="status-button" class="btn btn-brand-outline" type="button">Focus on Full Stack concepts</button>
+              <p id="status-output" class="mb-0 mt-3">The page is highlighting Full Stack thinking right now.</p>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="js-widget h-100">
+              <span class="section-label">Interactive content</span>
+              <h2 class="section-title h3">Simple to-do list</h2>
+              <p>Add a task to demonstrate DOM creation and event handling.</p>
+              <form id="task-form" class="mb-3">
+                <div class="input-group">
+                  <input id="task-input" class="form-control" type="text" placeholder="Add a study task">
+                  <button class="btn btn-brand" type="submit">Add</button>
+                </div>
+              </form>
+              <ul id="task-list" class="list-group list-group-flush rounded-4 overflow-hidden mb-0">
+                <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent text-light border-secondary-subtle">
+                  <span>Review JavaScript notes</span>
+                  <button type="button" class="btn btn-sm btn-outline-light">Done</button>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="validation" class="section-shell pt-0">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7">
+            <article class="surface-card h-100">
+              <span class="section-label">Form validation</span>
+              <h2 class="section-title h3">JavaScript validates user input before submission.</h2>
+              <form id="js-validation-form" class="row g-3">
+                <div class="col-md-6">
+                  <label for="js-name" class="form-label text-white">Name</label>
+                  <input id="js-name" name="name" class="form-control" type="text" placeholder="Your name">
+                </div>
+                <div class="col-md-6">
+                  <label for="js-email" class="form-label text-white">Email</label>
+                  <input id="js-email" name="email" class="form-control" type="email" placeholder="name@example.com">
+                </div>
+                <div class="col-12">
+                  <label for="js-message" class="form-label text-white">Message</label>
+                  <textarea id="js-message" name="message" class="form-control" rows="4" placeholder="Write a short message"></textarea>
+                </div>
+                <div class="col-12 d-grid d-sm-flex gap-2">
+                  <button class="btn btn-brand" type="submit">Run validation</button>
+                </div>
+              </form>
+              <div id="js-validation-feedback" class="alert alert-info mt-3 mb-0">Submit the form to see the validation result.</div>
+            </article>
+          </div>
+          <div class="col-lg-5">
+            <article class="surface-card h-100">
+              <span class="section-label">Dynamic summary</span>
+              <h2 class="section-title h3">This summary updates after submission.</h2>
+              <div class="demo-surface p-4">
+                <p class="mb-0" id="js-summary-output">Validation result appears here after submission.</p>
+              </div>
+              <div class="code-block mt-3 mb-0">
+                <pre><code>form.addEventListener('submit', (event) =&gt; {
+  event.preventDefault();
+  if (inputsAreValid) {
+    message.textContent = 'Validation successful';
+  }
+});</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer site-footer mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <p class="mb-0">&copy; <span data-year></span> CET188 Professional Portfolio</p>
+      <p class="mb-0">JavaScript page with counters, event handling, DOM updates and validation.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
